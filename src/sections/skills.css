@@ -1,0 +1,140 @@
+.skills-section {
+  /* min-height: 80vh; */
+  padding:60px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BIG FLOATING CARD */
+/* .skills-card {
+  width: 85%;
+  max-width: 1100px;
+  background: rgba(18, 25, 44, 0.85);
+  border-radius: 22px;
+  padding: 40px 0;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+} */
+
+.skills-card h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 26px;
+  color: #4fd1ff;
+}
+
+/* SLIDER WINDOW */
+.skills-slider {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* MOVING STRIP */
+.skills-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+}
+
+.skills-slider:hover .skills-track {
+  animation-play-state: paused;
+}
+
+/* SKILL CARD */
+.skill-box {
+  min-width: 160px;
+  height: 140px;
+  margin: 0 18px;
+  background: #0b0f1a;
+  border-radius: 16px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.skill-box:hover {
+  transform: translateY(-8px);
+}
+
+.skill-box span {
+  font-size: 34px;
+}
+
+.skill-box p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #cfd6f6;
+}
+
+/* ANIMATION */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.skill-card {
+  background: #12192c;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(79, 209, 255, 0.25);
+}
+
+.skill-card img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.skill-card span {
+  font-size: 14px;
+  color: #cfd6f6;
+}
+.skill-box {
+  background: #0e1424;
+  border-radius: 14px;
+  padding: 20px;
+  width: 140px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.skill-box img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.skill-box .emoji {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.skill-box p {
+  font-size: 14px;
+  color: #cfd6f6;
+}
